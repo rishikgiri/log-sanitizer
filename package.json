@@ -1,0 +1,47 @@
+{
+  "name": "@rkgiri/log-sanitizer",
+  "version": "0.1.0",
+  "description": "Removes passwords, keys, tokens, card numbers and email addresses from your logs.",
+  "keywords": [
+    "logging",
+    "redact",
+    "secrets",
+    "pino",
+    "winston",
+    "privacy"
+  ],
+  "homepage": "https://rishikeshkumar.com/node-packages/log-sanitizer/",
+  "license": "MIT",
+  "author": "Rishikesh Giri (https://rishikeshkumar.com)",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "types": "./types/index.d.ts",
+  "bin": {
+    "log-sanitizer": "src/cli.js"
+  },
+  "files": [
+    "src",
+    "types"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22.12"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rishikgiri/log-sanitizer.git"
+  },
+  "bugs": "https://github.com/rishikgiri/log-sanitizer/issues",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  }
+}
